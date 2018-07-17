@@ -1,3 +1,3 @@
-#Setup Note
+# Setup Note
 ### This is the note of how to build hadoop environment with hadoop, spark, mapr, hive...
 1. 
